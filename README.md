@@ -18,8 +18,8 @@ This repository serves as a **production-ready template** for ROS 2 development 
 ### 1. Clone and Setup
 
 ```bash
-# Clone this template
-git clone <your-repo-url> my_ros_project
+# Clone this template (replace 'my_ros_project' with your project name)
+git clone https://github.com/mitunkantipaul/ros_template_ws.git my_ros_project
 cd my_ros_project
 
 # Initial setup (creates venv, installs dependencies)
