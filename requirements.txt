@@ -1,0 +1,34 @@
+# =========================
+# Core Dependencies (Required by ROS 2 packages)
+# =========================
+PyYAML>=6.0.0
+Jinja2>=3.1.0
+typeguard>=4.0.0
+
+# =========================
+# Core ROS 2 Python packages
+# =========================
+rclpy>=3.3.0
+sensor-msgs>=4.9.0
+cv-bridge>=3.2.0
+
+# =========================
+# Computer Vision
+# =========================
+opencv-python>=4.5.0
+numpy>=1.25.0
+
+# =========================
+# Development Tools
+# =========================
+black>=25.0.0
+ruff>=0.0.350
+python-lsp-server[all]>=1.13.0
+python-lsp-black>=2.0.0
+# flake8>=7.0.0  # optional
+
+# =========================
+# Testing
+# =========================
+pytest>=7.0.0
+pytest-cov>=4.1.0

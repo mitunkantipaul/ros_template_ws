@@ -1,0 +1,24 @@
+{
+    "version": "0.2",
+    "language": "en",
+    "words": [
+        "colcon",
+        "cvbridge",
+        "distro",
+        "dylib",
+        "fourcc",
+        "gsub",
+        "htmlcov",
+        "imgmsg",
+        "ipch",
+        "jinja2",
+        "opencv",
+        "pycache",
+        "pytest",
+        "pyyaml",
+        "rclpy",
+        "setuptools",
+        "sprintf",
+        "venv"
+    ]
+}

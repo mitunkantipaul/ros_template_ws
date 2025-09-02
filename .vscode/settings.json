@@ -1,0 +1,71 @@
+{
+  // =========================
+  // ROS 2 Configuration
+  // =========================
+  "ros.distro": "humble",
+  // =========================
+  // Python Interpreter
+  // =========================
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  // =========================
+  // Python Analysis / Autocomplete
+  // =========================
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/src",
+    "${workspaceFolder}/.venv/lib/python3.10/site-packages",
+    "${workspaceFolder}/install/lib/python3.10/site-packages",
+    "${workspaceFolder}/build/camera_publisher"
+  ],
+  // =========================
+  // Formatting
+  // =========================
+  "editor.formatOnSave": true,
+  "editor.rulers": [
+    88
+  ],
+  "python.formatting.provider": "black",
+  // =========================
+  // Linting (Ruff)
+  // =========================
+  "python.linting.enabled": true,
+  "ruff.enable": true,
+  "ruff.importStrategy": "fromEnvironment",
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  // =========================
+  // File Associations
+  // =========================
+  "files.associations": {
+    "*.launch.py": "python",
+    "*.launch": "xml",
+    "*.xacro": "xml"
+  },
+  // =========================
+  // Spell Checker
+  // =========================
+  "cSpell.words": [
+    "colcon",
+    "cvbridge",
+    "fourcc",
+    "gazebo",
+    "imgmsg",
+    "Kanti",
+    "Mitun",
+    "opencv",
+    "rclcpp",
+    "rclpy",
+    "schematypens",
+    "urdf",
+    "usermod",
+    "xacro"
+  ],
+  "python.autoComplete.extraPaths": [
+    "/home/mitun/ros_template_ws/build/camera_publisher",
+    "/home/mitun/ros_template_ws/install/camera_publisher/lib/python3.10/site-packages",
+    "/opt/ros/humble/lib/python3.10/site-packages",
+    "/opt/ros/humble/local/lib/python3.10/dist-packages"
+  ],
+  "makefile.configureOnOpen": false
+}

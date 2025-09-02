@@ -1,0 +1,19 @@
+{
+  "recommendations": [
+    // Python
+    "ms-python.python",
+    "ms-python.black-formatter",
+    "ms-toolsai.jupyter",
+    // YAML / XML (for ROS launch & config files)
+    "redhat.vscode-yaml",
+    "redhat.vscode-xml",
+    // Spell checker
+    "streetsidesoftware.code-spell-checker",
+    // C/C++ tools (for ROS 2 C++ nodes or messages)
+    "ms-vscode.cpptools",
+    // Linter integration
+    "charliermarsh.ruff",
+    // ROS helper (snippets, syntax highlighting)
+    // "ms-iot.vscode-ros"
+  ]
+}

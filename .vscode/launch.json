@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Camera Publisher",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/camera_publisher/camera_publisher/camera_publisher.py",
+      "console": "integratedTerminal",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "envFile": "${workspaceFolder}/.env",
+      "env": {
+        "ROS_DISTRO": "humble",
+        "PYTHONPATH": "${workspaceFolder}/install/lib/python3.10/site-packages:${workspaceFolder}/build/camera_publisher"
+      },
+      "args": []
+    },
+    {
+      "name": "Debug Camera Publisher (with params)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/camera_publisher/camera_publisher/camera_publisher.py",
+      "console": "integratedTerminal",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "envFile": "${workspaceFolder}/.env",
+      "env": {
+        "ROS_DISTRO": "humble",
+        "PYTHONPATH": "${workspaceFolder}/install/lib/python3.10/site-packages:${workspaceFolder}/build/camera_publisher"
+      },
+      "args": [
+        "--ros-args",
+        "-p",
+        "debug:=true",
+        "-p",
+        "device_id:=0"
+      ]
+    }
+  ]
+}
