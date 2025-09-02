@@ -19,7 +19,6 @@ log/            # Build logs, test logs, and colcon execution logs
 # ------------------------------------------
 # Virtual environment directory (created by make setup)
 .venv/          # Python virtual environment with pip packages
-.venv           # Alternative pattern for .venv directory
 venv/           # Alternative venv directory name
 env/            # Another common venv directory name
 
